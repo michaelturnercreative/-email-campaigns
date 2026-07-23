@@ -1,1 +1,1 @@
-# -email-campaigns
+# email-campaigns
